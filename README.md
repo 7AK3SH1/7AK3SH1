@@ -1,16 +1,14 @@
-## Hi there 👋
+﻿# 7AK3SH1
 
-<!--
-**7AK3SH1/7AK3SH1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer building web platforms, AI agent tooling, and practical developer utilities.
 
-Here are some ideas to get you started:
+## Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full-stack web applications and scalable backend architecture
+- AI agent skills, workflow automation, and procedural tooling
+- Clean UI/UX engineering and performance-first delivery
+
+## Links
+
+- Portfolio: https://7ak3sh1.github.io
+- GitHub: https://github.com/7AK3SH1
