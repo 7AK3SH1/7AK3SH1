@@ -8,11 +8,6 @@ Software engineer building web platforms, AI agent tooling, and practical develo
 - AI agent skills, workflow automation, and procedural tooling
 - Clean UI/UX engineering and performance-first delivery
 
-## Tech Stack
-
-- **Languages:** Python, TypeScript, JavaScript, PHP, SQL, HTML/CSS
-- **Backend & Data:** REST APIs, relational database design (MySQL / MariaDB / PostgreSQL), automation pipelines
-- **Tooling:** Git, GitHub CLI, OpenXML / 3D procedural generation, modern web standards
 
 ## Selected Open-Source Work
 
