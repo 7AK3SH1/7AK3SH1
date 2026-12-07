@@ -9,14 +9,6 @@ Software engineer building web platforms, AI agent tooling, and practical develo
 - Clean UI/UX engineering and performance-first delivery
 
 
-## Selected Open-Source Work
-
-| Project | Stack | Overview |
-| :--- | :--- | :--- |
-| [ledgercraft-xlsx](https://github.com/7AK3SH1/ledgercraft-xlsx) | Python | Institutional 100% formula-driven Excel (`.xlsx`) financial model compiler in pure Python stdlib with native charts, 5x5 sensitivity heatmaps, and Excel COM audit. |
-| [morphdeck-3d](https://github.com/7AK3SH1/morphdeck-3d) | Python | Cinematic 3D glTF + Morph PowerPoint engineering skill for AI coding agents with procedural PBR archetypes, themes, and cross-platform OpenXML support. |
-
-
 ## Links
 
 - Portfolio: https://7ak3sh1.github.io
